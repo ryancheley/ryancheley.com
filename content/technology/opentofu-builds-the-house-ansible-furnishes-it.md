@@ -3,7 +3,7 @@ Date: 2026-11-16
 Author: ryan
 Tags: iac, Ansible, infrastructure-as-code
 Slug: opentofu-builds-the-house-ansible-furnishes-it
-Series: learnings-on-leave
+Series: Learnings on Leave
 Status: published
 
 If [OpenTofu](https://opentofu.org/) is the thing that builds your infrastructure, [Ansible](https://docs.ansible.com/) is the thing that configures it. While there is some overlap between the two, you should have each set of code do its own thing.

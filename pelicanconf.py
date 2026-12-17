@@ -13,6 +13,10 @@ PATH = "content"
 
 THEME = "pelican-clean-blog"
 
+# Setting PLUGINS disables namespace auto-discovery, so installed plugins are listed too
+PLUGIN_PATHS = ["plugins"]
+PLUGINS = ["feed_filter", "pelican_to_sqlite", "series", "simple_footnotes", "sitemap", "series_pages"]
+
 TIMEZONE = "America/Los_Angeles"
 
 DEFAULT_LANG = "en"
@@ -45,6 +49,7 @@ DISPLAY_PAGES_ON_MENU = False
 MENUITEMS = [
     ("About", "/pages/about"),
     ("Categories", "/pages/categories"),
+    ("Series", "/series/"),
     ("Curriculum Vitae", "/pages/cv"),
     ("Brag Doc", "/pages/brag-doc"),
     ("Archives", "/pages/archives"),

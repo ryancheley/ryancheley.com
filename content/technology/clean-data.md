@@ -3,7 +3,6 @@ Date: 2022-12-03
 Author: ryan
 Tags: data
 Slug: clean-data
-Series: Remove if Not Needed
 Status: draft
 
 One of the things that I hear / read about is becoming a 'data driven' organization. I see a lot of solutions being offered up to help get you there. I've seen and heard non-technical leaders indicate that they need analysts or developers to help get them to being a data driven organization. And you know what, they're right. They will need all of those things. Soon. But not right now. Do you know what they need right now? Clean data. Do you know how they get it?

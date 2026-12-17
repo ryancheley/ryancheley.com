@@ -3,7 +3,6 @@ Date: 2025-02-02
 Author: ryan
 Tags:
 Slug: moving-away-from-big-tech
-Series: Remove if Not Needed
 Status: published
 
 I'm trying to get off of Google and other large Tech company platforms this year. It's going to be a year(s) long journey i'm pretty sure, but today I was able to at least get the list of my accounts that use gmail as the email address. It was relatively straight forward, with a little help from Claude, to get me what I wanted.

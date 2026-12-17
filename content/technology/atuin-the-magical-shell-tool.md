@@ -3,7 +3,7 @@ Date: 2026-10-29
 Author: ryan
 Tags: atuin, shell, history
 Slug: atuin-the-magical-shell-tool
-Series: learnings-on-leave
+Series: Learnings on Leave
 Status: published
 
 In part two of my series, "Learning on Leave" I spent some time going through the [docs](https://docs.atuin.sh/latest/) for [Atuin](https://atuin.sh/). I even went down a rabbit hole of rolling my own sync server!

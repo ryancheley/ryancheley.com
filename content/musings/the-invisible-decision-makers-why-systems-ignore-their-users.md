@@ -3,7 +3,6 @@ Date: 2025-03-31
 Author: ryan
 Tags: systems
 Slug: the-invisible-decision-makers-why-systems-ignore-their-users
-Series: Remove if Not Needed
 Status: published
 
 ## The Origin of Systems

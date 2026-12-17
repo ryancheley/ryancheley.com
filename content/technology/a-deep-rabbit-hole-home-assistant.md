@@ -3,7 +3,7 @@ Date: 2026-12-01
 Author: ryan
 Tags: home, automation, home-assistant
 Slug: a-deep-rabbit-hole-home-assistant
-Series: learnings-on-leave
+Series: Learnings on Leave
 Status: published
 
 ## I just wanted to add my garage door opener to Apple's Home App.
