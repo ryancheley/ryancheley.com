@@ -3,7 +3,7 @@ Date: 2026-11-09
 Author: ryan
 Tags: iac, opentofu, terraform, infrastructure-as-code
 Slug: using-opentofu-to-manage-your-infrastructure-as-code
-Series: learnings-on-leave
+Series: Learnings on Leave
 Status: published
 
 In the [Django Commons](https://github.com/django-commons) organization we use [OpenTofu](https://opentofu.org/) to manage our Infrastructure as Code (IaC).
