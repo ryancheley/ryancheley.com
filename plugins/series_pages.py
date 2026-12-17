@@ -1,4 +1,4 @@
-"""Write a page per series at /series/<slug>/ listing its posts newest first."""
+"""Write a page per series at /series/<slug>/ listing its posts newest first, plus a /series/ index."""
 
 from operator import attrgetter
 
@@ -20,7 +20,8 @@ def add_series_urls(generators):
 
 def write_series_pages(generator, writer):
     template = generator.get_template("series_index")
-    for name, articles in generator.context["article_series"].items():
+    all_series = []
+    for name, articles in sorted(generator.context["article_series"].items(), key=lambda s: s[0].lower()):
         if not name:
             continue
         url = series_url(name, generator.settings)
@@ -33,6 +34,15 @@ def write_series_pages(generator, writer):
             series_name=name,
             series_articles=sorted(articles, key=attrgetter("date"), reverse=True),
         )
+        all_series.append({"name": name, "url": url, "count": len(articles)})
+    writer.write_file(
+        "series/index.html",
+        generator.get_template("series_list"),
+        generator.context,
+        relative_urls=generator.settings["RELATIVE_URLS"],
+        url="series/",
+        all_series=all_series,
+    )
 
 
 def register():
