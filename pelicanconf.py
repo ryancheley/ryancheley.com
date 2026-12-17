@@ -49,6 +49,7 @@ DISPLAY_PAGES_ON_MENU = False
 MENUITEMS = [
     ("About", "/pages/about"),
     ("Categories", "/pages/categories"),
+    ("Series", "/series/"),
     ("Curriculum Vitae", "/pages/cv"),
     ("Brag Doc", "/pages/brag-doc"),
     ("Archives", "/pages/archives"),
