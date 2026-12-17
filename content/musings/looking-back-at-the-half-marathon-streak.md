@@ -3,7 +3,6 @@ Date: 2025-01-17
 Author: ryan
 Tags: running
 Slug: looking-back-at-the-half-marathon-streak
-Series: Remove if Not Needed
 Status: published
 
 # Looking Back at the Half Marathon Streak

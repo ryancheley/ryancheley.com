@@ -3,7 +3,6 @@ Date: 2025-02-26
 Author: ryan
 Tags: rpi, raspberrypi
 Slug: raspbery-pis
-Series: Remove if Not Needed
 Status: published
 
 I have THREE raspberry pi's that I bought 7+ years ago now. And they still work as well today as they did then. They really are amazing little machines.

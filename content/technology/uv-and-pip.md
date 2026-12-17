@@ -3,7 +3,6 @@ Date: 2024-11-23
 Author: ryan
 Tags: pip, python, uv
 Slug: uv-and-pip
-Series: Remove if Not Needed
 Status: published
 
 On Sunday November 3 I posted [this](https://mastodon.social/@ryancheley/113420509533590631) to Mastodon:

@@ -57,7 +57,6 @@ There are seven bits of meta data that need to be added, but four of them are th
 ```
 Author: ryan
 Tags:
-Series: Remove if Not Needed
 Status: draft
 ```
 

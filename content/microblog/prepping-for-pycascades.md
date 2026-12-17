@@ -3,7 +3,6 @@ Date: 2025-02-04
 Author: ryan
 Tags:
 Slug: prepping-for-pycascades
-Series: Remove if Not Needed
 Status: published
 
 I'm heading to Portland this weekend to give a talk at [PyCascades](https://2025.pycascades.com/). I've given the talk before (last September in Durham, North Carolina at [Django Con US](https://www.youtube.com/watch?v=eALdLBOaQS0)) and I'm still excited to give it.

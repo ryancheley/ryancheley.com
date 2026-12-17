@@ -3,7 +3,6 @@ Date: 2026-11-08
 Author: ryan
 Tags:
 Slug: onboarding-new-team-members
-Series: Remove if Not Needed
 Status: draft
 
 Due to some structural changes at work we have 2 new employees from a sister organization starting with a department I oversee. We'll call this Department N.
